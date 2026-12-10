@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "uz.ariqsuvsarfi.app",
+    "sha256_cert_fingerprints": ["ШУ_ЕРГА_SHA-256_БАРМОҚ_ИЗИНИ_ҚЎЙИНГ"]
+  }
+}]

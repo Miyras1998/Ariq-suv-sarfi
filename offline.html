@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#163258">
+<title>Интернет йўқ — ariqsuvsarfi.uz</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,"Helvetica Neue",Helvetica,sans-serif;background:#f4f5f7;color:#1e293b;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;}
+.box{background:#fff;border:1px solid #e2e8f0;border-top:3px solid #163258;border-radius:3px;max-width:420px;width:100%;padding:32px 24px;}
+h1{font-size:20px;color:#163258;margin-bottom:10px;}
+p{color:#475569;font-size:14.5px;line-height:1.6;margin-bottom:8px;}
+.sub{font-size:13px;color:#64748b;}
+button{margin-top:18px;width:100%;padding:13px 16px;background:#1e4176;color:#fff;font-family:inherit;font-weight:700;font-size:15px;border:none;border-radius:2px;cursor:pointer;}
+button:active{background:#163258;}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1 id="t">Интернет билан алоқа йўқ</h1>
+  <p id="p1">Саҳифани юклаб бўлмади. Интернетга уланишни текширинг.</p>
+  <p class="sub" id="p2">Илгари очилган саҳифалар интернетсиз ҳам кўринади.</p>
+  <button id="b" onclick="location.reload()">Қайта уриниб кўриш</button>
+</div>
+<script>
+var T={
+ uz:["Интернет билан алоқа йўқ","Саҳифани юклаб бўлмади. Интернетга уланишни текширинг.","Илгари очилган саҳифалар интернетсиз ҳам кўринади.","Қайта уриниб кўриш"],
+ ru:["Нет подключения к интернету","Не удалось загрузить страницу. Проверьте подключение к интернету.","Ранее открытые страницы доступны и без интернета.","Повторить"],
+ qq:["Интернет пенен байланыс жоқ","Бетти жүклеўге болмады. Интернетке қосылыўды тексериң.","Алдын ашылған бетлер интернетсиз де көринеди.","Қайта урынып көриў"],
+ en:["No internet connection","The page could not be loaded. Please check your connection.","Pages you opened before are available offline.","Try again"]
+};
+var l='uz';try{l=localStorage.getItem('ariq_lang')||'uz';}catch(e){}
+var x=T[l]||T.uz;
+['t','p1','p2','b'].forEach(function(id,i){document.getElementById(id).textContent=x[i];});
+document.documentElement.lang=l==='qq'?'kaa':l;
+</script>
+</body>
+</html>
